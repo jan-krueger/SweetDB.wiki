@@ -9,5 +9,5 @@
 * DataSets
   * [Insert](https://github.com/sweetcode/SweetDB/wiki/DataSet---Insert)
   * Update (TODO)
-  * Delete
+  * [Delete](https://github.com/sweetcode/SweetDB/wiki/DataSet---Delete)
   * [Find](https://github.com/sweetcode/SweetDB/wiki/DataSet---Find)
