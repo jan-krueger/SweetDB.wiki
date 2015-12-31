@@ -1,0 +1,2 @@
+###About the `DataSets`
+You can compare a `DataSet` to a row in a table. The `DataSet` contains different `Fields` and all `Fields` have specified options (e.g.: `DataType`, `nullable` etc.) and the value of the `Field`.
