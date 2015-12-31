@@ -13,5 +13,5 @@
   * [Find](https://github.com/sweetcode/SweetDB/wiki/DataSet---Find)
 * Syntax
   * [SyntaxRule](https://github.com/sweetcode/SweetDB/wiki/Syntax---SyntaxRule)
-  * [DataTypes](https://github.com/sweetcode/SweetDB/wiki/Syntax---DataTypes)
   * SyntaxRuleBuilder (TODO)
+  * [DataTypes](https://github.com/sweetcode/SweetDB/wiki/Syntax---DataTypes)
