@@ -1,0 +1,2 @@
+###The Autosave Modus
+I recommend to only use the autosave modus if you want to make sure that all changes will be stored on your disk, but the disadvantage is that the modus is sometimes really slow. This is why I prefer a _normal_ environment to don't use the modus - just call the Database#store method when your application is about to be closed.
