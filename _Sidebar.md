@@ -11,3 +11,5 @@
   * [Update](https://github.com/sweetcode/SweetDB/wiki/DataSet---Update)
   * [Delete](https://github.com/sweetcode/SweetDB/wiki/DataSet---Delete)
   * [Find](https://github.com/sweetcode/SweetDB/wiki/DataSet---Find)
+* Syntax
+  * [DataTypes](https://github.com/sweetcode/SweetDB/wiki/Syntax---DataTypes)
