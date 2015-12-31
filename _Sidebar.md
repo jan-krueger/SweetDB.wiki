@@ -8,7 +8,7 @@
   * [Creation](https://github.com/sweetcode/SweetDB/wiki/Tables---Creation)
   * [Drop](https://github.com/sweetcode/SweetDB/wiki/Table---Drop)
 * DataSets
-  * About
+  * [About](https://github.com/sweetcode/SweetDB/wiki/DataSet---About)
   * [Insert](https://github.com/sweetcode/SweetDB/wiki/DataSet---Insert)
   * [Update](https://github.com/sweetcode/SweetDB/wiki/DataSet---Update)
   * [Delete](https://github.com/sweetcode/SweetDB/wiki/DataSet---Delete)
