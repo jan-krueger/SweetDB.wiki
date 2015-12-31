@@ -14,7 +14,7 @@
   * [Delete](https://github.com/sweetcode/SweetDB/wiki/DataSet---Delete)
   * [Find](https://github.com/sweetcode/SweetDB/wiki/DataSet---Find)
 * Syntax
-  * About
+  * [About](https://github.com/sweetcode/SweetDB/wiki/Syntax---About)
   * [SyntaxRule](https://github.com/sweetcode/SweetDB/wiki/Syntax---SyntaxRule)
   * [SyntaxRuleBuilder](https://github.com/sweetcode/SweetDB/wiki/Syntax---SyntaxRuleBuilder)
   * [DataTypes](https://github.com/sweetcode/SweetDB/wiki/Syntax---DataTypes)
