@@ -3,4 +3,5 @@
   * [Basic](https://github.com/sweetcode/SweetDB/wiki/Basic)
 * Tables
   * [Creation](https://github.com/sweetcode/SweetDB/wiki/Tables---Creation)
+  * [Drop](https://github.com/sweetcode/SweetDB/wiki/Table---Drop)
   * [Insert](https://github.com/sweetcode/SweetDB/wiki/Tables---Insert)
