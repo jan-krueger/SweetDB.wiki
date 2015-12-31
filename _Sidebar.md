@@ -8,6 +8,6 @@
   * [Find](https://github.com/sweetcode/SweetDB/wiki/Table---Find)
 * DataSets
   * [Insert](https://github.com/sweetcode/SweetDB/wiki/DataSet---Insert)
-  * Update (TODO)
+  * [Update](https://github.com/sweetcode/SweetDB/wiki/DataSet---Update)
   * [Delete](https://github.com/sweetcode/SweetDB/wiki/DataSet---Delete)
   * [Find](https://github.com/sweetcode/SweetDB/wiki/DataSet---Find)
