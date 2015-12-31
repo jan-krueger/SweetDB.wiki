@@ -1,6 +1,7 @@
 * [Home](https://github.com/sweetcode/SweetDB/wiki)
 * Database
   * [Basic](https://github.com/sweetcode/SweetDB/wiki/Basic)
+  * [Autosave](https://github.com/sweetcode/SweetDB/wiki/DataBase---Autosave)
 * Tables
   * [Creation](https://github.com/sweetcode/SweetDB/wiki/Tables---Creation)
   * [Drop](https://github.com/sweetcode/SweetDB/wiki/Table---Drop)
