@@ -6,3 +6,8 @@
   * [Drop](https://github.com/sweetcode/SweetDB/wiki/Table---Drop)
   * [Insert](https://github.com/sweetcode/SweetDB/wiki/Tables---Insert)
   * [Find](https://github.com/sweetcode/SweetDB/wiki/Table---Find)
+* DataSets
+  * [Insert](https://github.com/sweetcode/SweetDB/wiki/DataSet---Insert)
+  * Update (TODO)
+  * Delete
+  * [Find](https://github.com/sweetcode/SweetDB/wiki/DataSet---Find)
