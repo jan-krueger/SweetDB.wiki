@@ -3,7 +3,7 @@
 Table table = database.table("users");
 
 if(table.isPresent()) {
-     table.drop();
+     table.get().drop();
 }
 ```
 
