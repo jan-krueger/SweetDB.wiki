@@ -18,3 +18,8 @@
    * Is a string.
 * UUID
    * Is a `java.util.UUID`.
+
+Example usage:
+```java
+DataTypes.BOOLEAN
+```
