@@ -1,5 +1,15 @@
 ##`SweetDB#autosave`
-Activates the `autosave` modus.
 ```java
-database.autosave(true);
+database.autosave(true / false);
+```
+
+##`SweetDB#debugging`
+```java
+database.debugging(true / false);
+```
+
+
+##`SweetDB#storageThreads`
+```java
+database.storageThreads(10);
 ```
