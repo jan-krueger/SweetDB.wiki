@@ -1,4 +1,4 @@
-![Insert Graphic](http://prntscr.com/9kwwwq)
+![Insert Graphic](http://i.imgur.com/rBIc2zQ.png)
 
 ###1. Get the table
 ```java
