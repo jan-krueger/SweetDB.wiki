@@ -19,10 +19,9 @@ Optional<DataSet> result = users.findFirst(dataSet -> {
 ###3. Update
 ```java
 if(result.isPresent()) {
-    Field field = result.get().get("name").get();
+    Optional<Field> field = result.get().get("name");
     if(field.isPresent()) {
-        field.update("Michael");
-        table.store();
+        field.get().update("Michael");
     }
 }
 ```
