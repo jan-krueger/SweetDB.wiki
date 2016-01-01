@@ -1,3 +1,5 @@
+![Insert Graphic](http://prntscr.com/9kwwwq)
+
 ###1. Get the table
 ```java
 Table table = database.table("users").get();
