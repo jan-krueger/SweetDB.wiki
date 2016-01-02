@@ -1,6 +1,6 @@
 ###Find data in your tables
 
-###1. Get the table
+###First of all: Get the table
 ```java
 Table table = database.table("users").get();
 ```
