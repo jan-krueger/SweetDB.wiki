@@ -1,5 +1,5 @@
 ##`SweetDB#autosave`
-When this modus is activated (`true`) the database will store the affected every time when something is changing (`update`, `insert`, `delete`). Default: `false`.
+When this modus is activated (`true`) the database will store the affected data every time when something is changing (`update`, `insert`, `delete`). Default: `false`.
 ```java
 database.autosave(true / false);
 ```
