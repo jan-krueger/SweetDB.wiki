@@ -1,6 +1,6 @@
 ###How to drop a table.
 ```java
-Table table = database.table("users");
+Optional<Table> table = database.table("users");
 
 if(table.isPresent()) {
      table.get().drop();
