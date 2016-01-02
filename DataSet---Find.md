@@ -1,5 +1,3 @@
-###Find data in your tables
-
 ###First of all: Get the table
 ```java
 Table table = database.table("users").get();
