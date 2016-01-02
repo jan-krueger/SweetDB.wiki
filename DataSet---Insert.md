@@ -12,8 +12,6 @@ table.insert()
     .add("active", false)
     .add("time", Timestamp.from(Instant.now()))
 .build();
-
-table.store();
 ```
 
 Tada - the code above stores a new `DataSet` in the `users` table.
