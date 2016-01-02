@@ -1,5 +1,10 @@
 ###Find data in your tables
 
+###1. Get the table
+```java
+Table table = database.table("users").get();
+```
+
 ###All
 The code below finds all `DataSets` where the field `name` has the value `Yonas`.
 ```java
