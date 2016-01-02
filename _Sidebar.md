@@ -2,9 +2,9 @@
 * Database
   * [Basic](https://github.com/sweetcode/SweetDB/wiki/Basic)
   * [Autosave](https://github.com/sweetcode/SweetDB/wiki/DataBase---Autosave)
-  * [Settings (TODO)](https://github.com/sweetcode/SweetDB/wiki/Database---Settings)
+  * [Settings](https://github.com/sweetcode/SweetDB/wiki/Database---Settings)
 * Tables
-  * About
+  * About (TODO)
   * [Creation](https://github.com/sweetcode/SweetDB/wiki/Tables---Creation)
   * [Drop](https://github.com/sweetcode/SweetDB/wiki/Table---Drop)
 * DataSets
