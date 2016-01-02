@@ -11,7 +11,7 @@
 * FLOAT
    * Is a float.
 * INTEGER
-   * Is a integer.
+   * Is an integer.
 * SHORT
    * Is a short.
 * STRING
